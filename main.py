@@ -2,7 +2,10 @@
 
 import os
 
-ENTRY = "placeholder, replaced after the corpus duel"
+ENTRY = (
+    "I need one more dependency: I hallucinated it into my code three "
+    "messages ago, and installing it is cheaper than admitting I made it up."
+)
 
 
 def main() -> None:
